@@ -1,7 +1,9 @@
 # Backend
 
-API REST del Sistema de Gestión de Turnos, en Java con Spring Boot y Gradle.
+API REST Java 21, Spring Boot, Gradle y PostgreSQL. Flyway versiona el esquema. Spring JDBC implementa la capa Repository.
 
-La organización en capas —controller, service, repository, domain— está definida en [`docs/ARQUITECTURA.md`](../docs/ARQUITECTURA.md). El esquema de la base de datos que consume esta API está en [`database/schema.sql`](../database/schema.sql).
+Desde la raíz: `scripts/Iniciar-Backend.ps1` o `bash scripts/iniciar-backend.sh`. Construir con `./gradlew bootJar` y probar con `./gradlew test`; en Windows usar `.\gradlew.bat`.
 
-El código se agrega después de la aprobación del alcance por parte del tutor y del comité.
+Migraciones: `src/main/resources/db/migration`. V1 conserva el esquema aprobado; V2 corrige el cierre de pendientes con observaciones largas y V3 agrega mensajes de pacientes y avisos manuales de WhatsApp.
+
+Ver [README](../README.md), [API](../docs/API.md) y [pruebas](../docs/PRUEBAS.md).
