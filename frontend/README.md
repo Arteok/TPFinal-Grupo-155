@@ -1,7 +1,12 @@
 # Frontend
 
-Interfaz web del Sistema de Gestión de Turnos, en React con TypeScript y Vite.
+React, TypeScript y Vite. Reserva pública y administración profesional.
 
-Se comunica con el backend únicamente por API REST, según lo definido en [`docs/ARQUITECTURA.md`](../docs/ARQUITECTURA.md). Incluye el panel de la profesional y el flujo público de reserva de turnos.
+```powershell
+npm ci
+npm run dev
+```
 
-El código se agrega después de la aprobación del alcance por parte del tutor y del comité.
+Requiere backend en 8080. Abrir http://localhost:5173. Vite dirige `/api` al backend bajo el mismo origen. Construir con `npm run build`.
+
+Ver [README](../README.md) y [despliegue/cookies](../docs/DESPLIEGUE.md).
