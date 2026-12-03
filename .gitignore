@@ -14,3 +14,19 @@ build/
 .gradle/
 target/
 *.class
+
+# Configuración privada y resultados locales
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.log
+*.tsbuildinfo
+coverage/
+test-results/
+playwright-report/
+.idea/
+.vscode/
+
+# Salida del IDE para el backend
+/backend/bin/
