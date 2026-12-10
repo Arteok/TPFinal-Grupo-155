@@ -6,4 +6,4 @@ Desde la raíz: `scripts/Iniciar-Backend.ps1` o `bash scripts/iniciar-backend.sh
 
 Migraciones: `src/main/resources/db/migration`. V1 conserva el esquema aprobado; V2 corrige el cierre de pendientes con observaciones largas y V3 agrega mensajes de pacientes y avisos manuales de WhatsApp.
 
-Ver [README](../README.md), [API](../docs/API.md) y [pruebas](../docs/PRUEBAS.md).
+Ver [README](../README.md), [API](../docs/06-guia-tecnica/docs/API.md) y [pruebas](../docs/PRUEBAS.md).

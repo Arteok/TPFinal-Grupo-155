@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites tests="57" failures="0" errors="0" skipped="0">
+  <testsuite name="ar.edu.utn.turnos.MigracionV3Test" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-12T18:17:00.191Z" time="1.82">
+    <properties />
+    <testcase name="actualizaBaseV2SinPerderTurnosNiPacientes()" classname="ar.edu.utn.turnos.MigracionV3Test" time="1.82" />
+  </testsuite>
+  <testsuite name="ar.edu.utn.turnos.ReglasIntegracionTest" tests="56" skipped="0" failures="0" errors="0" timestamp="2026-11-12T18:17:05.567Z" time="12.189">
+    <properties />
+    <testcase name="servicioInactivo()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="10.782" />
+    <testcase name="rechazaSolapamiento()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.025" />
+    <testcase name="mensajesPrivadosValidacionYLecturaPersistente()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.328" />
+    <testcase name="noAusenteAntesDeHora()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.04" />
+    <testcase name="reservaPublicaFiltraYValida()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.068" />
+    <testcase name="pacientePorCoincidenciaCompleta()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.021" />
+    <testcase name="permiteContiguos()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.014" />
+    <testcase name="noInvalidaReservasExistentes()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.019" />
+    <testcase name="rechazaPasadoYLejano()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.01" />
+    <testcase name="cancelacionLiberaYTerminalNoSeReabre()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.021" />
+    <testcase name="avisosPersistenYNoSeMarcanAlConsultarlos()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.041" />
+    <testcase name="filtraRecordatorios()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.025" />
+    <testcase name="avisosRequierenSesionYCsrf()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.035" />
+    <testcase name="mismoInstanteEnUtcNoDuplicaReserva()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.02" />
+    <testcase name="grillaMediaHoraInclusoFranjaDesalineada()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.019" />
+    <testcase name="reprogramacionFallidaConservaDatos()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.023" />
+    <testcase name="reprogramacionConservaEstado()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.015" />
+    <testcase name="respetaCierreYRecesoEntreFranjas()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.018" />
+    <testcase name="calculaFinYDisponibilidad()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.011" />
+    <testcase name="cierreIdempotenteConNotaLarga()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.019" />
+    <testcase name="noSuperponeFranjas()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.014" />
+    <testcase name="falloNoCreaAvisoYReprogramacionPendienteEsClara()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.03" />
+    <testcase name="seguridadYLogin()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.232" />
+    <testcase name="excepcionBloquea()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.009" />
+    <testcase name="triggerValidaEstado()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.017" />
+    <testcase name="descuentaElPropioTurno()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.015" />
+    <testcase name="busquedaEscapaCaracteresEspeciales()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.009" />
+    <testcase name="concurrenciaConIniciosDistintosSuperpuestos()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.048" />
+    <testcase name="[1] a=PENDIENTE, b=PENDIENTE, permite=true" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.012" />
+    <testcase name="[2] a=PENDIENTE, b=CONFIRMADO, permite=true" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.004" />
+    <testcase name="[3] a=PENDIENTE, b=CANCELADO, permite=true" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.005" />
+    <testcase name="[4] a=PENDIENTE, b=REALIZADO, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.009" />
+    <testcase name="[5] a=PENDIENTE, b=AUSENTE, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.006" />
+    <testcase name="[6] a=CONFIRMADO, b=PENDIENTE, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.005" />
+    <testcase name="[7] a=CONFIRMADO, b=CONFIRMADO, permite=true" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.004" />
+    <testcase name="[8] a=CONFIRMADO, b=CANCELADO, permite=true" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.004" />
+    <testcase name="[9] a=CONFIRMADO, b=REALIZADO, permite=true" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.004" />
+    <testcase name="[10] a=CONFIRMADO, b=AUSENTE, permite=true" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.004" />
+    <testcase name="[11] a=CANCELADO, b=PENDIENTE, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.005" />
+    <testcase name="[12] a=CANCELADO, b=CONFIRMADO, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.007" />
+    <testcase name="[13] a=CANCELADO, b=CANCELADO, permite=true" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.005" />
+    <testcase name="[14] a=CANCELADO, b=REALIZADO, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.005" />
+    <testcase name="[15] a=CANCELADO, b=AUSENTE, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.005" />
+    <testcase name="[16] a=REALIZADO, b=PENDIENTE, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.005" />
+    <testcase name="[17] a=REALIZADO, b=CONFIRMADO, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.004" />
+    <testcase name="[18] a=REALIZADO, b=CANCELADO, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.005" />
+    <testcase name="[19] a=REALIZADO, b=REALIZADO, permite=true" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.004" />
+    <testcase name="[20] a=REALIZADO, b=AUSENTE, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.004" />
+    <testcase name="[21] a=AUSENTE, b=PENDIENTE, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.005" />
+    <testcase name="[22] a=AUSENTE, b=CONFIRMADO, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.004" />
+    <testcase name="[23] a=AUSENTE, b=CANCELADO, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.005" />
+    <testcase name="[24] a=AUSENTE, b=REALIZADO, permite=false" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.005" />
+    <testcase name="[25] a=AUSENTE, b=AUSENTE, permite=true" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.005" />
+    <testcase name="conservaReservasPreviasFueraDeGrilla()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.011" />
+    <testcase name="rechazaFueraDeFranja()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.008" />
+    <testcase name="doceReservasConcurrentes()" classname="ar.edu.utn.turnos.ReglasIntegracionTest" time="0.032" />
+  </testsuite>
+</testsuites>
