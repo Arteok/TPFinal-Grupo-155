@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://sweet-trust-production-13c1bb06.up.railway.app/api/:path*"
+    }
+  ]
+}
