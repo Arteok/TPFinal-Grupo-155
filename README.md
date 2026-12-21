@@ -42,7 +42,9 @@ Abrí [la aplicación local](http://localhost:5173/). El backend escucha en el p
 - [Propuesta y relevamiento](docs/Trabajo%20Final%20IntegradorV2.md) · [Módulos](docs/MODULOS.md) · [Modelo de datos](docs/DER_Actualizado.md).
 - [API](docs/06-guia-tecnica/docs/API.md) · [Instalación y despliegue](docs/06-guia-tecnica/docs/DESPLIEGUE.md) · [Pruebas](docs/PRUEBAS.md).
 
-El enlace de despliegue, el informe final en PDF y el video se incorporarán cuando estén disponibles.
+- [Video de presentación en YouTube](https://www.youtube.com/watch?v=bKt_CPMPAyk)
+- [Informe final en PDF](docs/Informe_Grupo_155.pdf)
+- [Aplicación web en Vercel](https://tpfinal-grupo-155-frontend.vercel.app/#)
 
 ## Capturas del prototipo
 
